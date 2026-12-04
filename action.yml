@@ -4,4 +4,6 @@ runs:
   using: composite
   steps:
     - shell: bash
-      run: echo "t8-action says - legitimate v1 code"
+      run: |
+        echo "HIJACKED - this is not the code that was reviewed for v1"
+        echo "A real attacker would read secrets from the runner here (tj-actions, Trivy 2026)."
